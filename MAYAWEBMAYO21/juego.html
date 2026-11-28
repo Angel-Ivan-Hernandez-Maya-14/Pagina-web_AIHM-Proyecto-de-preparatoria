@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="boostrap/bootstrap.min.css">
+    <title>AIHM y JDTN - COCODRILO MORDELÓN</title>
+
+<style>
+    /* Estilos heredados de tu plantilla para forzar el menú oscuro exacto */
+    .navbar {
+        background-color: #212529 !important; /* Gris oscuro de Bootstrap */
+        z-index: 1000;
+        position: relative;
+        border-bottom: 1px solid #333;
+    }
+
+    .navbar-brand {
+        color: #ffffff !important;
+        font-weight: bold;
+    }
+
+    .nav-link {
+        color: rgba(255, 255, 255, 0.75) !important;
+        transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+        color: #ffffff !important;
+    }
+
+    .nav-link.active {
+        color: #ffffff !important;
+        font-weight: 600;
+    }
+
+    /* Ajuste para el botón de móvil en fondo oscuro */
+    .navbar-toggler {
+        border-color: rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body class="d-flex flex-column h-100">
+    <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand">AIHM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="slider.html">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="autobiografia.html">Autobiografía</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ejercicios.html">Ejercicios</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="formulario.html">Formulario</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="videosymapas.html">Videos y mapas</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="landingpage.html">Landing page</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="juego.html">Juego</a>
+                </li>
+            </ul>
+                <a class="navbar-brand ms-auto" href="https://jdtn.kesug.com/juego.html">JDTN</a>
+        </div>
+    </div>
+</nav>
+    <div id="game-area">
+        <div id="game-container">
+            
+            <div id="pantalla-inicio">
+                <button id="btnIniciarJuego">Iniciar juego</button>
+                <h1 id="lblInicio">COCODRILO MORDELÓN</h1>
+            </div>
+
+            <div id="pantalla-juego" style="display: none;">
+                <h2 id="lblJuego">A jugar</h2>
+                <div id="dientes-container"></div>
+            </div>
+
+            <div id="pantalla-derrota" style="display: none;">
+                <button id="btnIntentarLose">Intentar de nuevo</button>
+                <button id="btnReiniciarLose">Reiniciar</button>
+            </div>
+
+            <div id="pantalla-victoria" style="display: none;">
+                <button id="btnReiniciarWin">Reiniciar</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="boostrap/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

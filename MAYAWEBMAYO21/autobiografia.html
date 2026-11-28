@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIHM-Autobiografía</title>
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="boostrap/bootstrap.min.css">
+    <script src="boostrap/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Estilos globales para fondo oscuro */
+        body {
+            background-color: #121212; /* Fondo casi negro */
+            color: #ffffff;           /* Texto blanco */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        /* Estilos para forzar el menú oscuro exacto */
+        .navbar {
+            background-color: #212529 !important; /* Gris oscuro de Bootstrap */
+            z-index: 1000;
+            position: relative;
+            border-bottom: 1px solid #333;
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.75) !important;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffffff !important;
+        }
+
+        .nav-link.active {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        /* Ajuste para el botón de móvil en fondo oscuro */
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.1);
+        }
+
+        /* Estilos para el contenido de la autobiografía */
+        .content-container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #d1d1d1; /* Gris claro para los párrafos */
+        }
+
+        /* Ajustes de etiquetas HTML para que no brillen */
+        mark {
+            background-color: #444;
+            color: #fff;
+        }
+
+        small {
+            color: #888;
+        }
+
+        b, strong {
+            color: #ffffff;
+        }
+
+        i {
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand">AIHM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="slider.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="autobiografia.html">Autobiografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ejercicios.html">Ejercicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="videosymapas.html">Videos y mapas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="landingpage.html">Landing page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="juego.html">Juego</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-container">
+        <h1>Autobiografía</h1>
+        <p>
+            Mi nombre es <b>Ángel Iván Hernández Maya</b>, nací el 7 de octubre del 2008 a las <small>11:23</small> de la noche. Mi madre se llama <b>Ángela Maya Jiménez</b> y mi padre se llama <strong>Jorge Iván Hernández García</strong>, y tengo una hermana menor, que se llama <strong>Dafne Cristal Hernández Maya</strong>. 
+        </p>
+        <p>
+            Estudié en el kínder <i>Américo Vespucio </i>por <mark>dos años</mark>, y lo más relevante para mi fueron los eventos de disfraces y las festividades navideñas, además que fue mi primera y única vez donde celebré mi cumpleaños en mi salón. En ese entonces yo era bastante <del>travieso y juguetón.</del>
+        </p>
+        <p>
+            Cuando salí del kínder entró a la primaria <i>Antonio Montes García</i> y estudié 6 años y quedé en el grupo B, allí fue una experiencia mucho más divertida, conocí nuevos compañeros, y he conocido mejor a algunos compañeros que estuvieron conmigo en el kínder, recuerdo que jugábamos al “te las quedas” o a escondites en el recreo, al principio tenía un comportamiento similar al del kínder, de hecho, una vez me expulsaron por 3 días, pero poco a poco fui mejorando mi comportamiento. Los maestros también eran muy buenos y me han nutrido de cierto conocimiento. También había eventos del Día del Niño, posadas, día de la Bandera, día de la Independencia de México qué estuvieron muy divertidos. Lo malo es que saliendo de la primaria entró la pandemia de <mark>COVID-19</mark> pero al menos, no bailé vals. 
+        </p>
+        <p>
+            Después estudié en la <del>Escuela Secundaria Técnica Número 71 María Guadalupe Rodríguez Marín</del>, en primer y segundo grado fue normal, lo malo fue la adaptación al cambio ya que teníamos que estudiar en línea, utilizar herramientas digitales como <small>Facebook, WhatsApp o Zoom</small>, además de que a veces hacían reuniones en Zoom pero que no tenía nada que ver con las materias de la escuela, eran organizadas por instituciones gubernamentales y la verdad me aburrían, además de que tuve algunos maestros que mandaban mucho trabajan y exigían mucho no más por que si. Pero un día del mes de enero del 2022 entré por primera vez a la secundaria de forma presencial, pero la mitad del grupo iba en la primera semana, y la otra mitad en la otra semana, y así sucesivamente hasta que la pandemia no fuera tan grave, allí pude conocer en persona a algunos compañeros, al principio agarrábamos cura, pero con el paso del tiempo, por alguna razón yo no les caía bien a muchos, aparte de que me tocó un muy mal grupo y de hecho, fue el peor grupo de toda la secundaria en el turno matutino, el G. La verdad se me hizo muy difícil ser sociable, de por si con el aislamiento en la pandemia, sumen le el mal grupo que me toco, esto provocó que fuera más reservado. 
+        </p>
+        <p>
+            Por suerte todo eso se acabó en junio del 2023, desde que salí del auditorio por la graduación, sentí una <b>gran satisfacción</b> por que por fin <mark>no volvería a entrar a esa secundaria</mark>, pero ahora tocaba un nuevo nivel académico difícil, la media superior, mejor conocida como preparatoria o bachillerato. 
+        </p>
+        <p>
+            Tenía dudas sobre si iba a quedar en la prepa qué había elegido, el cual fue <i>COBACH</i>, ya que aparte de que es la escuela que me queda más cerca de mi casa, tiene una muy buena reputación, ganándole incluso a preparatorias privadas, a mí no me hubiera gustado haber quedado en el Cbtis, el Cet de Mar o el <del>Conalep</del>. Por suerte, este año agarraron a los alumnos por el promedio y no se hizo el examen de <del>CENEVAL</del>, porque sentí muy feliz cuando supe que había quedado en COBACH, pero aún faltaba saber en que turno y grupo quedé, y después de un tiempo supe que había quedado en el 102 Matutino. 
+        </p>
+        <p>
+            Mi primer día fue normal del primer semestre, conocí a muchos nuevos compañeros, y aunque al principio éramos un grupo medio travieso, poco a poco nos fuimos convirtiendo en un grupo armonioso. Eso sí, es más difícil la prepa por los trabajos, exámenes, y los proyectos transversales como el de la estufa, y también es difícil por los experimentos de Química. Los maestros también son muy buenos enseñando, solo que a veces sus criterios de evaluación o exámenes sacan de onda. En el segundo semestre ya tenía más o menos un panorama sobre los temas y proyectos que se iban a acatar, entre los que puedo destacar la línea del tiempo sobre el plantel COBACH Guaymas o el de hacer un experimento casero, mi equipo y yo hicimos un Globo de Cantoya. 
+            Sin embargo, a finales de segundo semestre teníamos que escoger la capacitación, las cuales son <em>Informática</em> y Servicios Turísticos, investigué sobre que se hace en cada capacitación y me interesé por la Informática ya que está relacionada con la carrera de Ingeniería en Software, el cual es la carrera que quiero estudiar, además de que tengo dos primos que estudiaron esa carrera. Por suerte quedé en la capacitación de Informática y conocí a otros compañeros que eran de los otros grupos <sub>(201 y 203 Matutino)</sub>. Los proyectos fueron más desafiantes, como, por ejemplo, darle mantenimiento a una laptop, configurar un router, los ensayos cada semana, entre otros. Pero al menos somos buen grupo. Pero también hubo cosas positivas, como el viaje a Hermosillo, principalmente a conocer el Centro Ecológico y la UNISON, además de que visitamos un centro comercial llamado Galerías Mall, la verdad fue una experiencia increíble. Una cosa que no me gusto para nada de este semestre fue que el servicio social fuera obligatorio en tercer y cuarto semestre, ya que, si no lo acredito, no me puedo graduar, pero al menos escoger un servicio que pueda formarme laboralmente, así que decidí entrar al <ins>Club de Informática</ins> donde hago los programas que me piden en el lenguaje <b>C++</b>. 
+        </p>
+        <p>
+            Actualmente estoy cursando cuarto semestre, un semestre la verdad <strong>difícil</strong>, principalmente por las obras, los círculos de lectura que se tiene que hacer semanalmente, y algunas actividades confusas, laboriosas o difíciles de hacer. Sin embargo, a veces intento desestresarme platicando y agarrando cura con mis amigos. Espero que en los próximos semestres me preparen lo suficiente tanto personal, emocional y laboralmente para afrontar situaciones difíciles y cumplir mis metas, además de poder ingresar a la universidad que más me interese y que me prepare para ser un próximo <strong>ingeniero en Software.</strong>
+        </p>
+    </div>
+</body>
+</html>

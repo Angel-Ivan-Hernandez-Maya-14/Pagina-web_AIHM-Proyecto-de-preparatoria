@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHM-Ejercicios</title>
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="boostrap/bootstrap.min.css">
+    <script src="boostrap/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Estilos globales para fondo oscuro */
+        body {
+            background-color: #121212; /* Fondo casi negro */
+            color: #ffffff;           /* Texto blanco */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        /* Estilos para forzar el menú oscuro exacto */
+        .navbar {
+            background-color: #212529 !important; /* Gris oscuro de Bootstrap */
+            z-index: 1000;
+            position: relative;
+            border-bottom: 1px solid #333;
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.75) !important;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffffff !important;
+        }
+
+        .nav-link.active {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        /* Ajuste para el botón de móvil en fondo oscuro */
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.1);
+        }
+
+        /* Estilos para las tablas en modo oscuro */
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 30px auto;
+            background-color: #1e1e1e;
+            border: 1px solid #444;
+        }
+
+        td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: center;
+            vertical-align: middle;
+            color: #d1d1d1;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand">AIHM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="slider.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autobiografia.html">Autobiografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="ejercicios.html">Ejercicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="videosymapas.html">Videos y mapas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="landingpage.html">Landing page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="juego.html">Juego</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h1>Tablas de San Valentín</h1>
+
+    <table border="1px">
+        <tr>
+            <td>
+                <img src="img/yoen2025.jpg">
+            </td>
+            <td>
+                Columna2
+            </td>
+            <td rowspan="3">
+                Columna3
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Columna1
+            </td>
+            <td>
+                <img src="img/yoen2025.jpg">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Columna1
+            </td>
+            <td>
+                Columna2
+            </td>
+        </tr>
+    </table>
+
+    <table border="1px">
+        <tr>
+            <td>TE</td>
+            <td></td>
+            <td rowspan="2">
+                <img src="img/collagesvbro.jpg">
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>QUIERO</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>MUCHO</td>
+        </tr>
+        <tr>
+            <td colspan="2">AUHSOJ</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <img src="img/unbroeljoshcpposi.jpg">
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

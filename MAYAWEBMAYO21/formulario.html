@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIHM-Formulario</title>
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="boostrap/bootstrap.min.css">
+    <script src="boostrap/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Estilos globales para fondo oscuro */
+        body {
+            background-color: #121212; /* Fondo casi negro */
+            color: #ffffff;           /* Texto blanco */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        /* Estilos para forzar el menú oscuro exacto */
+        .navbar {
+            background-color: #212529 !important; /* Gris oscuro de Bootstrap */
+            z-index: 1000;
+            position: relative;
+            border-bottom: 1px solid #333;
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.75) !important;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffffff !important;
+        }
+
+        .nav-link.active {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        /* Ajuste para el botón de móvil en fondo oscuro */
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.1);
+        }
+
+        /* Estilos específicos para el formulario Dark */
+        .form-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .form-label {
+            color: #d1d1d1;
+            font-weight: 500;
+        }
+
+        /* Personalización de inputs y selects en modo oscuro */
+        .form-control, .form-select {
+            background-color: #2b2b2b !important;
+            border: 1px solid #444 !important;
+            color: #ffffff !important;
+        }
+
+        .form-control:focus, .form-select:focus {
+            background-color: #333 !important;
+            border-color: #666 !important;
+            box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.1) !important;
+            color: #ffffff !important;
+        }
+
+        .form-control::placeholder {
+            color: #666 !important;
+        }
+
+        /* Botón personalizado */
+        .btn-primary {
+            background-color: #3d3d3d;
+            border: none;
+            padding: 10px 30px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #555;
+        }
+
+        .form-check-label {
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand">AIHM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="slider.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autobiografia.html">Autobiografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ejercicios.html">Ejercicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="formulario.html">Formulario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="videosymapas.html">Videos y mapas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="landingpage.html">Landing page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="juego.html">Juego</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Registro de usuario</h2>
+            <!--Formulario-->
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">Nombre(s):</label>
+                    <input type="text" class="form-control" minlength="3" required>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Apellidos:</label>
+                    <input type="text" class="form-control" minlength="3" required>
+                </div>
+                <div class="col-md-2">
+                    <label for="inputState" class="form-label">Género</label>
+                    <select id="inputState" class="form-select" required>
+                        <option value="" selected>Escoger...</option>
+                        <option>Masculino</option>
+                        <option>Femenino</option>
+                    </select>
+                </div>
+                <div class="col-md-8">
+                    <label for="inputAddress" class="form-label">Dirección (calle y fraccionamiento/colonia):</label>
+                    <input type="text" class="form-control" id="inputAddress" required placeholder="Ejemplo: Calle 13, Colonia Centro">
+                </div>
+                
+                <div class="col-md-2">
+                    <label for="inputHouseNum" class="form-label">Número de casa:</label>
+                    <input type="text" class="form-control" id="inputHouseNum" required placeholder="Ejemplo: 55">
+                </div>
+                <div class="col-md-4">
+                    <label for="selector-estado" class="form-label">Estado</label>
+                    <select id="selector-estado" class="form-select" required>
+                        <option selected>Escojer...</option>
+                        <option value="CDMX">Ciudad de México</option>
+                        <option value="EDOMEX">Estado de México</option>
+                        <option value="Jalisco">Jalisco</option>
+                        <option value="Veracruz">Veracruz</option>
+                        <option value="Puebla">Puebla</option>
+                        <option value="Guanajuato">Guanajuato</option>
+                        <option value="NuevoLeon">Nuevo León</option>
+                        <option value="Chiapas">Chiapas</option>
+                        <option value="Michoacan">Michoacán</option>
+                        <option value="Oaxaca">Oaxaca</option>
+                        <option value="BC">Baja California</option>
+                        <option value="Chihuahua">Chihuahua</option>
+                        <option value="Tamaulipas">Tamaulipas</option>
+                        <option value="Guerrero">Guerrero</option>
+                        <option value="Coahuila">Coahuila</option>
+                        <option value="Hidalgo">Hidalgo</option>
+                        <option value="Sinaloa">Sinaloa</option>
+                        <option value="Sonora">Sonora</option>
+                        <option value="SLP">San Luis Potosí</option>
+                        <option value="Queretaro">Querétaro</option>
+                        <option value="Yucatan">Yucatán</option>
+                        <option value="Tabasco">Tabasco</option>
+                        <option value="QuintanaRoo">Quintana Roo</option>
+                        <option value="Morelos">Morelos</option>
+                        <option value="Durango">Durango</option>
+                        <option value="Zacatecas">Zacatecas</option>
+                        <option value="Aguascalientes">Aguascalientes</option>
+                        <option value="Tlaxcala">Tlaxcala</option>
+                        <option value="Nayarit">Nayarit</option>
+                        <option value="Campeche">Campeche</option>
+                        <option value="BCS">Baja California Sur</option>
+                        <option value="Colima">Colima</option>
+
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="selector-ciudad" class="form-label">Ciudad</label>
+                    <select id="selector-ciudad" class="form-select" disabled required>
+                        <option value="">Selecciona un estado primero</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label for="inputZip" class="form-label">Código postal:</label>
+                    <input type="text" class="form-control" id="inputZip" required minlength="5" maxlength="5">
+                </div>
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="gridCheck" required>
+                        <label class="form-check-label" for="gridCheck">
+                            Acepto los términos y condiciones
+                        </label>
+                    </div>
+                </div>
+                <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary">Aceptar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script>
+    const ciudadesPorEstado = {
+        "CDMX":["Iztapalapa","Gustavo A. Madero","Álvaro Obregón","Tlalpan","Coyoacán","Cuauhtémoc","Venustiano Carranza","Benito Juárez","Xochimilco","Azcapotzalco","Iztacalco","Miguel Hidalgo","Tláhuac","La Magdalena Contreras","Cuajimalpa de Morelos"],
+        "EDOMEX":["Toluca", "Ecatepec de Morelos", "Ciudad Nezahualcóyotl", "Naucalpan de Juárez", "Ciudad de Tlanepaltla", "Chimalhuacán", "Ciudad López Mateos", "Cuatitlán Izcalli", "Valle del Chalco", "Ixtapaluca", "San Francisco Coacalco", "Ciudad Nicolás Romero", "Ojo de Agua", "Buenavista", "San Pablo de las Salinas", "Chicoloapan de Juárez", "Chalco de Díaz Covarrubias", "Cuatlitlán", "Texcoco de Mora", "Tepexpan", "Los Reyes de Acaquilpan", "Fuentes del Valle"],
+        "Jalisco":["Guadalajara", "Zapopan", "Tlaquepaque", "Tonalá", "Puerto Vallarta", "Hacienda Santa Fe", "Ciudad Guzmán", "Lagos de Moreno", "Tepatitlán de Morelos", "Ocotlán", "Coyula", "San Francisco Tesistán", "Arandas", "San Juan de los Lagos","Autlán de Navarro","San Agustín","Tlajomulco de Zuñiga","Las Pintas","Tala","Valle de los Molinos","San José del Castillo","Ixtapa","La Barca","Ameca","Zapotlanejo","Tequila","Santa Cruz del Valle","Tuxpan","Sayula"],
+        "Coahuila": ["Saltillo", "Torreón", "Monclova", "Piedras Negras","Acuña","Ramos Arizpe", "Frontera", "Matamoros", "Sabinas", "San Pedro", "Nueva Rosita", "Ciudad Melchor Múzquiz", "Parras de la Fuente", "Francisco I. Madero", "Castaños", "Nava", "San Buenaventura", "Allende", "Palaú", "Arteaga", "Zaragoza", "Cuatro Ciénegas de Carranza", "San Antonio del Coyote", "Concordia", "Minas de Barroterán","Morelos","General Cepeda", "Villa Unión", "Colonia Venustiano Carranza", "Hércules", "Nadadores", "Hidalgo", "La Partida", "La Concha", "El Cambio", "Ocampo", "Viesca", "Cloete", "San Carlos", "Albia", "Maravillas", "Agua Nueva", "El Perú", "Solima", "Escuadrón Doscientos Uno", "Hormiguero", "Granada", "Atalaya", "Purísima", "El Cuije", "Santa Ana del PIlar", "Veinte de Noviembre", "Seis de Octubre", "El Pilar", "San Esteban de Egipto", "Nuevo Mieleras", "El Pacífico", "Santo Niño Aguanaval", "Santa Cecilia", "El Dólar", "Manantial", "San Felipe Aguanaval", "Benito Juárez", "Vizcaya", "Corona", "La Esperanza", "El Consuelo", "Andalucía", "Vicente Guerrero", "Solís", "El Jagüey de Ferniza", "Carneros"],
+        "Sonora": ["Hermosillo", "Ciudad Obregón", "Nogales", "San Luis Río Colorado","Navojoa","Guaymas", "Agua Prieta", "Caborca", "Puerto Peñasco", "Esperanza", "Empalme", "Cananea", "Miguel Alemán", "Huatabampo", "Magdalena de Kino", "Pueblo Yaqui", "Villa Juárez", "Sonoyta", "Santa Ana", "Nacozari de García", "Álamos", "Etchojoa", "Vícam", "Providencia", "Ures", "La Unión","Marte R Gómez y Tobarito", "Bácum", "Bacobampo", "San Ignacio Río Muerto", "Cócorit", "Esqueda", "Pótam", "Imuris", "Francisco Javier Mina", "Naco", "Bahía de Kino", "Pesqueira", "Ingeniero Luis B. Sánchez", "Pitiquito", "Plutarco Elías Calles", "Ingeniero Luis B. Sánchez", "Benjamin Hill","Carbó", "Moctezuma","Buaysiacobe", "San José de Bácum", "Sahuaripa", "Golfo de Santa Clara", "Yábaros","San Pedro de la Cueva","Quiriego","Rosario","La Colorda","Tecoripa","Suaqui Grande","Ónavas","Soyopa","Yécora","Maycoba","Mazatán","Bacanora","Arivechi","Tepache","Divisaderos","Nácori Chico","Bacadéhuachi","Huásabas","Cumpas","Huachinera","Bacerac","Bavispe","Rayón","Baviácora","Aconchi","Banámichi","Arizpe","Bacoachi","Cucurpe","Querobabi","Trincheras","Puerto Libertad","Puerto Lobos","Desemboque","El Diamante","Bahía la Choya","Quitovac","Islita","Lagunitas","El Mocúzari","Etchoropo"],
+        "NuevoLeon": ["Monterrey", "Ciudad Apodaca","San Pedro Garza García", "Guadalupe","General Escobedo","San Nicolás de los Garza","Ciudad Benito Juárez","Ciudad Santa Catarina","García","Cadereyta Jiménez","Jardines de la Silla","Linares","Montemorelos","Pesquería","Santiago","Ciudad Sabinas Hidalgo","Ciénega de Flores","Ciudad Allende"],
+        "Veracruz":["Veracruz","Xalapa-Enriquez","Coatzacoalcos","Poza Rica de Hidalgo","Córdoba","Orizaba","Minatitlán","Tuxpan de Rodríguez Cano","San Andrés Tuxtla","Martínez de la Torre","Coatepec","Papantla de Olarte","Acayucan","Tierra Blanca","Las Choapas","Pánuco","Río Blanco"],
+        "Puebla":["Puebla de Zaragoza","Tehuacán","Cholula de Rivadavia","San Bernardino Tlaxcalancingo","Amozoc de Mota","Atlixco","San Martín Texmelucan de Labastida","Teziutlán","Huauchinango","Izúcar de Matamoros","San Andrés Cholula","Xicotepec de Juárez","Ciudad de Zacatlán","San Juan Cuautlancingo","Sanctórum","Ciudad de Ajalpan","Acatzingo de Hidalgo","Tecamachalco","Huejotzingo","Santa María Moyotzingo","Tepeaca de Negrete","Ciudad Serdán","Ciudad de Chignahuapan","Altepexi","Santiago Momoxpan","San Rafael Tlanalapan","San Salvador el Seco","Acatlán de Osorio","Los Reyes de Juárez","Tepatlaxco de Hidalgo","San Lorenzo Almecatla","Ciudad de Libres","San Sebastián Zinacatepec"],
+        "Guanajuato":["León de los Aldama","Irapuato","Celaya","Salamanca","Guanajuato","San Miguel de Allende","Silao","San Francisco del Rincón","Valle de Santiago","Cortazar","Dolóres Hidalgo","Acámbaro","Purísima de Bustos","Uriangato","San Luis de la Paz","Marfil","Yerbabuena","Juventino de las Rosas","Pénjamo","Moroleón","Salvatierra","San Felipe","Apaseo el Grande","Abasolo","Villagrán","San José Iturbude","Apaseo el Alto","Yuriria","Romita","Comonfort","Jaral del Progreso","Ciudad Manuel Delgado","Cuerámaro","San Miguel Octopan","Empalme Escobedo","Valtierrilla","Tarimoro"],
+        "Chiapas":["Tuxtla Gutiérrez","Tapachula de Córdoba y Ordoñez","San Cristóbal de las Casas","Comitán de Domínguez","Heroica Chiapa de Corzo","Palenque","Cintalapa de Figueroa","Ocosingo","Ocozocoautla de Espinosa","Tonalá","Villaflores","Berriozábal","Huixtla","Reforma","Motozintla de Mendoza","Arriaga","Las Margaritas","Frontera Comalapa","Las Rosas","Teopisca","Suchiapa","Mapastepec","Cacahoatán","Yajalón","Pijijiapan","Ciudad Hidalgo","Pichucalco"],
+        "Michoacan":["Morelia","Uruapan","Zamora de Hidalgo","Apatzingán","La Piedad de las Cabadas","Zitácuaro","Ciudad Lázaro Cárdenas","Ciudad Hidalgo","Sahuayo de Morelos","Jacona de Plancarte","Pátzcuaro","Zacaou","Los Reyes de Salgado","Las Guacamayas","Maravatío de Ocampo","Puruándiro","Nueva Italia de Ruiz","Tacámbaro de Codallos","La Orilla","Yurécuaro","Jiquilpan de Juárez","Huetamo de Nuñez","Paracho de Verduzco","Ario de Rosales","Peribán de Ramos","Tepalcatepec","Zinapécuaro de Figueroa","Cherán","Santa Clara de Cobre","Nuevo San Juan Parangaricutiro","Tangancícuaro de Arista","Quiroga"],
+        "Oaxaca":["Oaxaca de Juárez","Ciudad de Juchitán de Zaragoza","Santa Cruz Xoxocotlán","San Juan Bautista Tuxtepec","Salina Cruz","Huajuapan de León","Santa Lucía del Camino","Santo Domingo Tehuantepec","Puerto Escondido","Santiago Pinotepa Nacional","Loma Bonita","Miahuatlán de Porfirio Díaz","Ciudad Ixtepec","San Antonio de la Cal","Santa María Atzompa","Crucecita","Heroica Ciudad de Tlaxiaco","Matías Romero Avendaño","San Jacinto Amilpas","Villa de Zaachila","Ocotlán de Morelos","Vicente Guerrero","Asunción Nochixtlán","Cuilápam de Guerrero","Río Grande","Tlacolula de Matamoros","Zimatlán de Álvarez","San Pedro Pochutla","Unión Hidalgo","Santa Cruz Amilpas","San Blas Atempa","Putla Villa de Guerrero","Huautla de Jiménez","San Francisco Telixtlahuaca","Tlalixtac de Cabrera","Heroica Ciudad de Ejutla de Crespo","El Rosario","Chahuites","Brisas de Zicatela","Santiago Juxtlahuaca","Santa María Huatulco","San Lorenzo Cacaotepec","Santiago Jamiltepec","San Pablo Villa de Mitla","San Pablo Huixtepec","Santa María Jalapa de Marqués","Santa María Xadani","San Agustín de las Juntas"],
+        "BC":["Tijuana","Mexicali","Ensenada","Rosarito","Tecate","Villa del Campo","Maneadero","Ciudad Guadalupe Victoria","Lázaro Cárdenas","San Felipe","Vicente Guerrero (San Quintín)","El Sauzal de Rodríguez","Camalú","Emiliano Zapata","Ciudad Morelos","Vicente Guerrero (Mexicali)","Primo Tapia","Colonia Venustiano Carranza","Delta","Nueva Colonia Hindú","Ejido Hermosillo","San Quintín"],
+        "Guerrero":["Acapulco","Chilpancingo","Iguala","Zihuantanejo","Tlapa","Taxco","Chilapa","Zumpango","Ometepec","Ciudad Altamirano","Teloloapan","Tixtla","Petatlán","Arcelia","Atoyac","Ayutla","Huitzuco","Técpan","Coyuca de Benitez","Ixtapa","San Marcos","Cruz Grande"],
+        "Chihuahua":["Ciudad Juárez","Chihuahua","Cuauhtémoc","Delicias","Hidalgo del Parral","Nuevo Casas Grandes","Santa Rosalía de Camargo","Jiménez","Meoqui","Aldama","Manuel Ojinaga","Santa Eulidia","Guacochi","Ascensión","Madera","Saucillo","San Juanito","Villa Ahumada","Colonia Anáhuac","Cárdenas","Santa Bárbara","La Junta","San Buenaventura","Guerrero","Casas Grandes","Ejido Benito Juárez","Guadalupe y Calvo","Puerto Palomas de Villa","Santa Cruz de Rosales","Janos"],
+        "Tamaulipas":["Reynosa","Matamoros","Nuevo Laredo","Ciudad Victoria","Tampico","Ciudad Madero","Altamira","Miramar","Ciudad Río Bravo","Ciudad Mante","Valle Hermoso","San Fernando","Ciudad Miguel Alemán","Aldama","Estación Manuel","Ciudad Gustavo Díaz Ordaz","Soto la Marina","González"],
+        "Hidalgo":["Pachuca","Tulancingo","Tizayuca","Huejutla","Ixmiquilpan","Tepeji","Actopan","Sahagún","Zacualtipán","Tula","Apan","Mixquiahuala"],
+        "Sinaloa":["Culiacán","Mazatlán","Los Mochis","Guasave","Guamúchil","Escuinapa de Hidalgo","Licenciado Benito Juárez","Navolato","Costa Rica","Gabriel Leyva Solano","Juan José Ríos","La Cruz","El Rosario","Villa Unión","Eldorado","Adolfo Ruiz Cortines","El Fuerte","Ahome","General Ángel Flores","Choix","Heroica Ciudad Concordia","Higuera de Zaragoza","El Diez","Isla del Bosque","Cosalá"],
+        "SLP":["San Luis Potosí","Soledad de Graciano Sáchez","Ciudad Valles","Matehuala","Río Verde","Ciudad Fernández","Ébano","Tamazunchale","Salinas de Hidalgo","Tamuín","Cerritos"],
+        "Queretaro":["Santiago de Querétaro","San Juan del Río","EL Pueblito","Juriquilla","Tequisquiapan","San Pedro Mártir","San José el Alto","Santa Rosa Jáuregui","Saldarriaga","Venceremos","San José de los Olvera","La Pradera","Ezequiel Montes","La Negreta","Cadereyta de Montes","Montenegro","Jalpan de Serra","Pedro Escobedo","El Refugio","Candiles"],
+        "Tabasco":["Villahermosa","Cárdenas","Comacalco","Paraíso","Cunduacán","Tenosique de Pino Suárez","Teapa","Frontera","Emiliano Zapata","Jalpa de Méndez","Reforma","Huimanguillo","La Venta","Benito Juárez","Macusnapa","Balancán"],
+        "QuintanaRoo":["Cancún","Playa del Cármen","Chetumal","Cozumel","Tulum","Felipe Carrillo Puerto","Puerto Aventuras","Alfredo V. Bonfil","Puerto Morelos","José María Morelos","Isla Mujeres","Bacalar","Kantunilkín","Loeona Vicario","Calderitas"],
+        "Yucatan":["Mérida","Kanasín","Valladolid","Tizimín","Umán","Progreso","Ticul","Tekax de Álvaro Obregón","Hunucmá","Oxkutzcab","Motul de Carrillo Puerto","Peto","Izamal","Chemax","Maxcanú","Conkal","Muna","Espita","Akil","Acanceh","Tixkokob","Cholul","Tekit","Tzucacab","Halachó","Tecoh","Seyé","Caucel","Celestún","Buctzotz"],
+        "Morelos":["Cuernavaca","Cuautla","Jiutepec","Temixco","Tepoztlán","Xochitepec","Yecapixtla","Emiliano Zapata","Tezoyuca","Chiconcuac","Tres de Mayo","Yautepec de Zaragoza","Juan Morales","San Pedro Apatlaco","Cocoyoc","Ciudad Ayala","Anenecuilco","Tetecalita","Xoxocotla","Xochicalco","Alpuyeca","Atlacholoaya","Zacatepec de Hidalgo","Santa Rosa Treinta","Santa Fe","Tepetzingo","Temimilcingo","Acamilpa","Pueblo Nuevo","San Nicolás Galeana","Jojutla","San Antonio Chiverías","Los Pilares","José María Morelos y Pávon","Jicarero","Bonanza","Tlatenchi","Pedro Amaro","Higuerón","Tlaquiltenango","Tlaltizapán","Huatecalco","Santa Catarina","Miacatlán","Mazatepec"],
+        "Zacatecas":["Fresnillo","Zacatecas","Guadalupe","Jerez de García Salinas","Víctor Rosales","Río Grande","Loreto","Sombrerete","Ojocaliente","Tlaltenango de Sánchez Román","Trancoso","Nochistlán de Mejía","Jalpa","Juan Aldama","Miguel Auza","Villanueva","Valparaíso","Tacoaleche","San Pedro Piedra Gorda"],
+        "Durango":["Victoria de Durango","Gómez Palacio","Ciudad Lerdo","Santiago Papasquiaro","El Salto","Guadalupe Victoria","Vicente Guerrero","Nuevo Ideal","Canatlán","Cuencamé de Ceniceros","Villa Unión","Bermejillo","Tlahualilio de Zaragoza","Nazareno","Ciudad Juárez","Mapimí","Santa María del Oro","Nombre de Dios","Peñón","Tayoltita","Santa Catarina de Tepehuanes","Francisco I. Madero","Rodeo"],
+        "Aguascalientes":["Aguascalientes","Jesús María","Pabellón de Arteaga","Calvillo","Rincón de Romos","San Francisco de los Romo","Jesús Gómez Portugal","La Ribera","Pocitos","Ojocaliente","Palo Alto","Villa Juárez","Cosio","San José de Gracia","Paseos de la Providencia","Real de Asientos","Tepzalá","Villa Licenciado Jesús Téran","Paseos de Aguascalientes","Pabellón de Hidalgo"],
+        "Tlaxcala":["San Pablo del Monte","Huamantla","Chiautempan","Apizaco","Zacatelco","Calpulalpan","Contla","Tlaxcala de Xicohténcatl","Papalotla","Ocotlán","Teolocholco","La Magdalena Tlaltelulco","Taxco","Tetla","Acuitlapilco","Santo Toribio","El Carmen Tequexquitla","Nanacamilpa","Tenancingo","San Andrés Ahuashuantepec","Xaloztoc","Tetlanohcan","Mazatecohco","San Isidrio Buen Suceso","Amaxac"],
+        "Nayarit":["Tepic","Xalisco","San Vicente","San José del Valle","Ixtlán del Río","Mezcales","Tuxpan","Compostela","Acaponeta","Santiago Ixcuintla","Bucerías","Ruiz","Las Varas","Tecuala","San Juan de Abajo","San Blas","La Peñita de Jaltemba","Villa Hidalgo","Las Jarretaderas","Valle de Banderas","Ahuacatlán"],
+        "Campeche":["San Francisco de Campeche","Ciudad del Cármen","Champotón","Escárcega","Calkini","Dzitbalché","Hecelchakán","Candelaria","Seybaplaya","Pomuch","Lerma","Tenabo","Hopelchén","Sabancuy","Isla Aguada","Bécal","Nunkiní"],
+        "BCS":["La Paz","Cabo San Lucas","San José del Cabo","Ciudad Constitución","Loreto","Santa Rosalía","Guerrero Negro","Villa Alberto Andrés Alvarado Arámburo","Ciudad Insurgentes","Todos Santos","El Centenario","Puerto San Carlos","El Pescadero","Heroica Mulegé","Chametla","Melitón Albáñez Domínguez","Bahía Tortugas","La Ribera","Puerto Adolfo López Mateos","San Francisco","Los Barriles","Bahía Asunción","El Sargento","Miraflores","Villa Ignacio Zaragoza","Villa Morelos","Las Margaritas","General Juan Domínguez Cota","Estero de la Bocana"],
+        "Colima":["Manzanillo","Colima","Ciudad Valle de Álvarez","Tecomán","Ciudad Armería","Coquimatlán","Quesería","Cuauhtémoc","El Colomo","Comala","Cerro de Ortega","Cofradía de Juárez","Jalipa","Minatitlán","Colonia Bayardo","Ixtlahuacán","Rincón de López","Madrid","Pueblo Juárez","Tecolapa","El Tapiche","Alzada","El Naranjo","Caleras"]
+
+    };
+
+    const estadoSelect = document.getElementById('selector-estado');
+    const ciudadSelect = document.getElementById('selector-ciudad');
+
+    estadoSelect.addEventListener('change', function() {
+        const estadoVal = this.value;
+        
+        // ESTO TE DIRÁ EL ERROR EN LA CONSOLA (F12)
+        console.log("Estado seleccionado:", estadoVal);
+
+        ciudadSelect.innerHTML = '<option value="">Escoger ciudad...</option>';
+        
+        // Verificamos si el estado seleccionado existe en nuestro "diccionario"
+        if (estadoVal && ciudadesPorEstado[estadoVal]) {
+            console.log("Ciudades encontradas para:", estadoVal);
+            ciudadSelect.disabled = false; // Aquí se desbloquea
+
+            ciudadesPorEstado[estadoVal].forEach(ciudad => {
+                const option = document.createElement('option');
+                option.value = ciudad;
+                option.textContent = ciudad;
+                ciudadSelect.appendChild(option);
+            });
+        } else {
+            console.log("No se encontraron ciudades o el estado está vacío.");
+            ciudadSelect.disabled = true;
+        }
+    });
+</script>
+</body>
+</html>

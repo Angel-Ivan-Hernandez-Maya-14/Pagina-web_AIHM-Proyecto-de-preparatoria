@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIHM-Videos y mapa</title>
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="boostrap/bootstrap.min.css">
+    <script src="boostrap/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Estilos globales para fondo oscuro */
+        body {
+            background-color: #121212; /* Fondo casi negro */
+            color: #ffffff;           /* Texto blanco */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        /* Navbar personalizado Dark */
+        .navbar {
+            background-color: #212529 !important;
+            border-bottom: 1px solid #333;
+            margin-bottom: 30px;
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.75) !important;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffffff !important;
+        }
+
+        .nav-link.active {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        /* Títulos simples sin líneas */
+        .custom-title {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            display: block;
+            width: 100%;
+            font-weight: 500;
+            color: #ffffff;
+        }
+
+        /* Estilos para contenedores de videos */
+        .video-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .video-wrapper {
+            background-color: #1e1e1e;
+            padding: 8px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            margin-bottom: 10px;
+        }
+
+        .video-label {
+            font-size: 1rem;
+            color: #bbb;
+            margin-top: 5px;
+        }
+
+        /* Estilo para el mapa */
+        .map-section {
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid #333;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-top: 10px;
+        }
+
+        .map-section iframe {
+            border-radius: 8px;
+            width: 100%;
+            filter: grayscale(20%) invert(90%) hue-rotate(180deg);
+        }
+
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand">AIHM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="slider.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autobiografia.html">Autobiografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ejercicios.html">Ejercicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="videosymapas.html">Videos y mapas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="landingpage.html">Landing page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="juego.html">Juego</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container-fluid px-4">
+        <!-- Título de Videos -->
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="custom-title">Videos favoritos</h2>
+            </div>
+        </div>
+        
+        <!-- Fila de Videos acomodados (Cuadrícula de 1x4 para 4 videos en una fila) -->
+        <div class="row g-3">
+            <div class="col-md-3">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/VxX3HJgAqU0?si=At-1KrzthS5m9S38" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <p class="video-label">I'm still getting over you</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/BmTthfO1LXs?si=2ospNJ8pxiil3528" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <p class="video-label">Reto del botón-Mr Beast</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/qaeHKoq_CLM?si=A4Mg2-wxyggU8qUL&amp;start=224" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <p class="video-label">Iron Man</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/FN_XMyxQxRI?si=r_HFxT6vt2X-hLDH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <p class="video-label">La PC más potente (me la quiero comprar)<p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Título de Ubicación -->
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="custom-title">Mi ubicación</h2>
+            </div>
+        </div>
+
+        <!-- Mapa acomodado -->
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="map-section">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3524.329798585166!2d-110.91963299999999!3d27.953184300000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86c97ab372746d99%3A0xcaf911a9c5cecb7c!2sMar%20del%20Nte.%2097%2C%20Misioneros%2C%2085423%20Guaymas%2C%20Son.!5e0!3m2!1ses-419!2smx!4v1777335925221!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
